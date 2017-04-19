@@ -11,3 +11,6 @@ Here are 5 Steps to a bright smile:
 
 5. Make It Lighter with Lipstick: To instantly have a bright smile, shades of lipstick with a blue undertone (instead of yellow or orange) will contrast the yellow hue in your teeth and make them appear bright.
 
+
+
+[Caldentalgroup](http://caldentalgroup.com/wp-content/uploads/2016/08/logo.jpg)
