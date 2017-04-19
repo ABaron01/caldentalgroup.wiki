@@ -13,4 +13,3 @@ Here are 5 Steps to a bright smile:
 
 
 
-[Caldentalgroup](http://caldentalgroup.com/wp-content/uploads/2016/08/logo.jpg)
